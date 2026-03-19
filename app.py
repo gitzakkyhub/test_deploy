@@ -79,7 +79,8 @@ with st.sidebar:
     # api_provider = st.selectbox("AIプロバイダー", ["Anthropic (Claude)", "OpenAI (GPT)"])
     api_provider = st.selectbox("AIプロバイダー", ["Anthropic (Claude)"])
 
-    api_key = st.text_input("APIキー", type="password", placeholder="sk-...")
+    # api_key = st.text_input("APIキー", type="password", placeholder="sk-...")
+    api_key = st.secrets["API_KEY"]
 
     if api_provider == "Anthropic (Claude)":
         model = st.selectbox("モデル", [
